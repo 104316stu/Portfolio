@@ -9,7 +9,7 @@ const projecten = [
     {
         titel: "ManjiKickAudio",
         tekst: "Roblox audio ID's zoeken, beluisteren en kopiëren.",
-        link: "https://audios.manjikick.com/",
+        link: "https://audios.manjikick.net/?utm_source=portfolio",
         bezig: true
     },
     {
